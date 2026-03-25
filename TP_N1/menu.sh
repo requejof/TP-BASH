@@ -30,6 +30,7 @@ while true; do
         1)
             mkdir -p "$HOME/EPNro1"/{entrada,salida,procesado}
     cp consolidar.sh "$HOME/EPNro1/"
+    cp ejemplo_alumnos.txt "$HOME/EPNro1/entrada"
     echo "Entorno creado en $HOME/EPNro1"
             ;;
         2)
